@@ -1,0 +1,43 @@
+Name: Ahmed Raza
+
+Contact Information:
+Email: ahmed.raza@email.com
+Phone: +92-300-1234567
+Location: Pakistan
+
+Professional Summary:
+Detail-oriented Electrical Engineer with hands-on experience in power systems,
+industrial automation, and control systems. Strong background in electrical
+design, troubleshooting, and system integration with an interest in applying
+automation and AI tools to improve efficiency and reliability.
+
+Education:
+Bachelor of Science in Electrical Engineering
+National University of Sciences and Technology (NUST)
+
+Technical Skills:
+• Power Systems Analysis
+• Electrical Circuit Design
+• PLC Programming (Siemens, Allen-Bradley)
+• SCADA Systems
+• MATLAB & Simulink
+• Python for Automation
+• Embedded Systems
+• Signal Processing
+• Electrical Testing & Commissioning
+
+Professional Experience:
+Electrical Engineer
+ABC Engineering Solutions
+June 2021 – Present
+
+- Designed and reviewed electrical schematics for industrial projects
+- Worked on PLC-based automation systems and SCADA monitoring
+- Performed system testing, commissioning, and fault diagnosis
+- Developed Python scripts to automate data logging and reporting
+- Coordinated with multidisciplinary teams during system integration
+
+Projects:
+- Industrial Motor Control System using PLC and VFDs
+- Power Quality Analysis using MATLAB
+- Embedded monitoring sys
